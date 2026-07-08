@@ -57,7 +57,7 @@ LaTER/
 The released supervised training data is hosted at [`LATENT-SWITCH-69K`](https://huggingface.co/datasets/Tioe/LATENT-SWITCH-69K). The current trainer reads parquet files, so first export the Hugging Face dataset to the expected local path:
 
 ```bash
-bash later/scripts/data/prepare_latent_switch_69k.sh
+bash later/scripts/data/hf_download.sh
 ```
 
 By default this writes:
